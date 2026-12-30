@@ -1,0 +1,22 @@
+[
+  {
+    "inicio": 0.25,
+    "fin": 1.0,
+    "texto": "¿QUÉ ES ESTO?"
+  },
+  {
+    "inicio": 1.0,
+    "fin": 1.75,
+    "texto": "MAGIKA LO SABE"
+  },
+  {
+    "inicio": 1.75,
+    "fin": 2.45,
+    "texto": "EN UN SEGUNDO"
+  },
+  {
+    "inicio": 2.45,
+    "fin": 3.03,
+    "texto": "SIN ABRIRLO"
+  }
+]
